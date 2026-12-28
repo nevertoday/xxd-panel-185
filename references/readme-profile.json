@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 185｜Monochrome Sticker with Pale Accent: reduces a photo's subject to its outline, gesture, proportions and key features and draws it as one small, sticker-like hand-drawn spot graphic — black or dark-grey hand-drawn lines with white or pale solid shapes, clear edges and a slight hand-made irregularity — placed at or near the centre of wide, clean negative space. The image is almost entirely black and white on a white or warm off-white ground, with a single pale accent colour from the photo, usually ice or sky blue, used only in a tiny area, and a few quiet words at the edge of the whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-185 or asks for a minimal black-and-white sticker-style spot illustration with one pale accent from a photo.",
-  "short_description": "黑白浅色贴纸小品：把照片主体画成一枚黑白手绘贴纸小图，只点一处浅蓝等浅色",
+  "short_description": "一抹浅冰蓝·负空间构图·散文单行本：把照片主体画成一枚黑白手绘贴纸小图，只点一处浅蓝等浅色",
   "zh-CN": {
-    "name": "黑白浅色贴纸小品",
+    "name": "一抹浅冰蓝·负空间构图·散文单行本",
+    "old_name": "黑白浅色贴纸小品",
+    "open": "像从相册里剪下一小块，贴在白纸上。大片空白排着英文，线稿上轻轻点着浅色。",
+    "points": [
+      {
+        "title": "把棚子拆了，伞才接住雨",
+        "text": "雨天海边那张，透明伞原本撑在铁皮棚下。画里省了候车亭和站牌，留着蓝长椅、打伞的老人和水洼。屋檐不在了，斜雨丝洒在伞边，这把伞才真挡起了雨。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "几笔淡蓝撑出整片海湾",
+        "text": "高台看海那张，浅冰蓝水彩没有边框，边缘淡进纸里。近处的老人画得大，远处的渔船缩成线稿小船。大小一拉开，巴掌大的淡蓝就撑出宽阔的海湾。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "纸面大半空着，怎么才不像没画完？提示词里写的是「Spot Illustration」，中文叫补白插画，指悬在空白里的无框小图。轮廓收干净，颜色只点一两处，旁边再落一行小字，空白就像有意留的。",
+    "trick_prompt": "米白纸底大留白补白插画，不画背景，黑钢笔线勾出主体，只占一小块；借原图一种浅色点染，配手写短句。",
+    "when": "背景杂的照片都适合：撑伞等车的人、窗边背影，或石堤上的小物。",
     "tagline": "把照片主体画成一枚小小的黑白手绘贴纸图形，只点一处浅色。",
     "look": "照片主体只留下轮廓、动作、比例和最能认出的特征，变成一个尺寸很小、独立存在的手绘贴纸式图形，居中或略偏地放在大片干净留白里。黑色或深灰手绘线条配白色、浅色实体形，轮廓清楚，带一点手绘的不规则感。整张几乎只有黑白，唯一的颜色是从照片里取来的一种浅色，常见是浅冰蓝或天空蓝，只占极小一块。留白边缘可以放几个安静的小字。",
     "traits": ["单个小图形", "手绘贴纸感", "黑白主导", "单点浅色", "大片留白"],
