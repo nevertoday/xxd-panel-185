@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 185｜Monochrome Sticker with Pale Accent
+# XXD Panel 185｜Pale Ice Blue · Negative-Space Composition · Essay Paperback
 
 **Draws a photo's subject as one small black-and-white hand-drawn sticker graphic with a single pale accent.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It's like a little piece snipped from a photo album and pasted onto white paper. English lettering sits in a wide stretch of blank space, with a touch of pale colour on the line drawing.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Remove the shelter, and the umbrella catches the rain"><br><strong>Remove the shelter, and the umbrella catches the rain</strong><br>In the rainy seaside scene, the original photo shows a clear umbrella held up beneath a corrugated-metal shelter. The illustration leaves out the bus shelter and stop sign, keeping the blue bench, the elderly person with an umbrella, and the puddles. With the roof gone, slanting rain falls around the umbrella, and it finally looks as if the umbrella is keeping the rain off.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="A few pale blue strokes open up the whole bay"><br><strong>A few pale blue strokes open up the whole bay</strong><br>In the lookout-over-the-sea image, the pale ice-blue watercolour illustration has no frame, and its edges fade into the paper. The elderly person nearby is drawn large; the fishing boats in the distance shrink to little line drawings. That difference in scale lets a palm-sized wash of pale blue open up a broad bay.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Most of the paper is blank. How do you keep it from looking unfinished? The prompt uses “Spot Illustration”, a small unframed image floating in empty space to fill it out. Keep the outline clean, add just one or two touches of colour, then set a short line of text beside it. The blank space will look deliberate.
+
+Copy this line:
+
+> Warm ivory paper with generous blank space, a spot illustration with no background; draw the subject in black pen lines, taking up only a small area; use one pale colour from the reference image as a light tint, with a short handwritten phrase.
+
+**When to use it:** Works well with busy-background photos: someone waiting for a bus under an umbrella, a figure seen from behind by a window, or a small object on a stone seawall.
+
+**Formerly:** Monochrome Sticker with Pale Accent<br>**Keywords:** One small graphic · Hand-drawn sticker · Black and white · Single pale accent · Wide whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 185 prompt.
 
-- **What it looks like:** Only the outline, gesture, proportions and most recognisable features of your subject are kept, turned into one very small, self-contained hand-drawn graphic that looks like a sticker, placed at or slightly off the centre of wide, clean whitespace. Black or dark-grey hand-drawn lines meet white or pale solid shapes, with clear edges and a little hand-made irregularity. The whole image is almost only black and white; the one colour is a pale tone taken from the photo, usually ice blue or sky blue, filling only a tiny spot. A few quiet words can sit at the edge of the whitespace.
-- **Keywords:** One small graphic · Hand-drawn sticker · Black and white · Single pale accent · Wide whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

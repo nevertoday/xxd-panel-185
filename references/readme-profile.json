@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 185｜Monochrome Sticker with Pale Accent: reduces a photo's subject to its outline, gesture, proportions and key features and draws it as one small, sticker-like hand-drawn spot graphic — black or dark-grey hand-drawn lines with white or pale solid shapes, clear edges and a slight hand-made irregularity — placed at or near the centre of wide, clean negative space. The image is almost entirely black and white on a white or warm off-white ground, with a single pale accent colour from the photo, usually ice or sky blue, used only in a tiny area, and a few quiet words at the edge of the whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-185 or asks for a minimal black-and-white sticker-style spot illustration with one pale accent from a photo.",
+  "skill_description": "XXD Panel 185｜Pale Ice Blue · Negative-Space Composition · Essay Paperback: reduces a photo's subject to its outline, gesture, proportions and key features and draws it as one small, sticker-like hand-drawn spot graphic — black or dark-grey hand-drawn lines with white or pale solid shapes, clear edges and a slight hand-made irregularity — placed at or near the centre of wide, clean negative space. The image is almost entirely black and white on a white or warm off-white ground, with a single pale accent colour from the photo, usually ice or sky blue, used only in a tiny area, and a few quiet words at the edge of the whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-185 or asks for a minimal black-and-white sticker-style spot illustration with one pale accent from a photo. Formerly Monochrome Sticker with Pale Accent.",
   "short_description": "一抹浅冰蓝·负空间构图·散文单行本：把照片主体画成一枚黑白手绘贴纸小图，只点一处浅蓝等浅色",
   "zh-CN": {
     "name": "一抹浅冰蓝·负空间构图·散文单行本",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Monochrome Sticker with Pale Accent",
+    "name": "Pale Ice Blue · Negative-Space Composition · Essay Paperback",
+    "old_name": "Monochrome Sticker with Pale Accent",
+    "open": "It's like a little piece snipped from a photo album and pasted onto white paper. English lettering sits in a wide stretch of blank space, with a touch of pale colour on the line drawing.",
+    "points": [
+      {
+        "title": "Remove the shelter, and the umbrella catches the rain",
+        "text": "In the rainy seaside scene, the original photo shows a clear umbrella held up beneath a corrugated-metal shelter. The illustration leaves out the bus shelter and stop sign, keeping the blue bench, the elderly person with an umbrella, and the puddles. With the roof gone, slanting rain falls around the umbrella, and it finally looks as if the umbrella is keeping the rain off.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "A few pale blue strokes open up the whole bay",
+        "text": "In the lookout-over-the-sea image, the pale ice-blue watercolour illustration has no frame, and its edges fade into the paper. The elderly person nearby is drawn large; the fishing boats in the distance shrink to little line drawings. That difference in scale lets a palm-sized wash of pale blue open up a broad bay.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "Most of the paper is blank. How do you keep it from looking unfinished? The prompt uses “Spot Illustration”, a small unframed image floating in empty space to fill it out. Keep the outline clean, add just one or two touches of colour, then set a short line of text beside it. The blank space will look deliberate.",
+    "trick_prompt": "Warm ivory paper with generous blank space, a spot illustration with no background; draw the subject in black pen lines, taking up only a small area; use one pale colour from the reference image as a light tint, with a short handwritten phrase.",
+    "when": "Works well with busy-background photos: someone waiting for a bus under an umbrella, a figure seen from behind by a window, or a small object on a stone seawall.",
     "tagline": "Draws a photo's subject as one small black-and-white hand-drawn sticker graphic with a single pale accent.",
     "look": "Only the outline, gesture, proportions and most recognisable features of your subject are kept, turned into one very small, self-contained hand-drawn graphic that looks like a sticker, placed at or slightly off the centre of wide, clean whitespace. Black or dark-grey hand-drawn lines meet white or pale solid shapes, with clear edges and a little hand-made irregularity. The whole image is almost only black and white; the one colour is a pale tone taken from the photo, usually ice blue or sky blue, filling only a tiny spot. A few quiet words can sit at the edge of the whitespace.",
     "traits": ["One small graphic", "Hand-drawn sticker", "Black and white", "Single pale accent", "Wide whitespace"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "淡色を添えた白黒ステッカー小品",
-    "tagline": "写真の主役を、淡い色を一点だけ添えた小さな白黒の手描きステッカー図形にします。",
+    "name": "淡いアイスブルー・余白を活かした構図・散文の単行本",
+    "old_name": "淡色を添えた白黒ステッカー小品",
+    "open": "アルバムから小さく切り取って、白い紙に貼ったようです。広い余白に英語が並び、線画には淡い色がそっと差してあります。",
+    "points": [
+      {
+        "title": "屋根をなくして、傘が雨を受ける",
+        "text": "雨の日の海辺の絵です。元の写真では、透明な傘はトタン屋根の下で開かれています。絵では待合所とバス乗り場の標識を省き、青いベンチと傘を差す年配の人、水たまりを残しています。屋根がなくなり、斜めの雨筋が傘の縁に降ることで、この傘がようやく雨を防いでいます。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "淡い青の数筆で湾を描く",
+        "text": "高台から海を見る絵では、淡いアイスブルーの水彩には枠がなく、縁が紙に溶け込んでいます。手前の年配の人は大きく、遠くの漁船は小さな線画の船です。人物と船の大きさの差で、手のひらほどの淡い青が広い湾を描き出します。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "紙面の大半を空けたままだと、どうすれば描きかけに見えないでしょう。プロンプトにある「Spot Illustration」は、日本語ではスポットイラストといい、余白に浮かぶ枠のない小さな絵を指します。輪郭をすっきりまとめ、色は1、2か所にだけ差し、そばに短い文字を1行添えると、余白も意図的に残したように見えます。",
+    "trick_prompt": "生成りの紙に大きな余白をとったスポットイラスト。背景は描かず、黒い万年筆の線でモチーフを描き、小さな一角に収める。元画像から淡い色を1色選んで差し色にし、手書きの短い文を添える。",
+    "when": "背景が雑然とした写真に向いています。傘を差してバスを待つ人、窓辺の後ろ姿、石積みの堤防にある小さなものなどです。",
+    "tagline": "写真の主役を小さな白黒の手描きステッカー風グラフィックにし、淡い色を1か所だけ添えます。",
     "look": "主役の輪郭、動き、比率、いちばん見分けやすい特徴だけを残し、とても小さく独立した手描きのステッカー風図形にして、広くきれいな余白の中央か少しずらした位置に置きます。黒か濃いグレーの手描きの線に白や淡い色の面を合わせ、輪郭ははっきりしつつ手描きらしい不揃いさが少し残ります。画面はほぼ白と黒だけで、色は写真から取った淡い一色、たいていはアイスブルーや空色を、ごく小さな面積にだけ使います。余白の端に静かな言葉を数語置くこともあります。",
-    "traits": ["小さな単独図形", "手描きステッカー", "白黒が主役", "一点の淡色", "広い余白"],
+    "traits": ["小さなグラフィック1点", "手描きステッカー風", "白黒が主役", "淡い色を1か所", "広い余白"],
     "good": [
       "輪郭がはっきりした単一の主役：犬、カップ、帽子、小さな車",
       "はっきりした小さな動きのある人や動物：伸びをする猫、跳ぶ人、ボールをくわえた犬",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "옅은 강조색의 흑백 스티커 소품",
-    "tagline": "사진의 주인공을 옅은 색 한 점만 더한 작은 흑백 손그림 스티커 그래픽으로 그립니다.",
+    "name": "연한 아이스 블루 한 점 · 네거티브 스페이스 구도 · 산문집",
+    "old_name": "옅은 강조색의 흑백 스티커 소품",
+    "open": "앨범에서 작은 조각을 오려 흰 종이에 붙인 듯해요. 넓은 여백에는 영어가 놓이고, 선화에는 옅은 색이 살짝 더해져 있어요.",
+    "points": [
+      {
+        "title": "정류장을 덜어내니 우산이 제 몫을 하네요",
+        "text": "비 오는 바닷가 그림이에요. 원본 사진에서 투명 우산은 철판 지붕 아래 펼쳐져 있었어요. 그림은 정류장과 버스 정류장 표지판을 덜어내고, 파란 벤치와 우산을 쓴 노인, 물웅덩이를 남겼어요. 지붕이 사라지자 비스듬한 빗줄기가 우산 가장자리에 떨어져, 우산이 비를 제대로 막아 주게 돼요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "옅은 파란색 몇 획으로 넓은 만을 펼쳐요",
+        "text": "높은 곳에서 바다를 보는 장면에는 연한 아이스 블루 수채화가 테두리 없이 놓이고, 가장자리는 종이에 스며들듯 흐려져요. 가까이 있는 노인은 크게 그리고, 멀리 있는 어선은 작고 간결한 선화로 줄였어요. 크기 차이를 크게 두니 손바닥만 한 연한 파란색이 넓은 만을 펼쳐 보여요.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "종이의 대부분을 비워 두면 어떻게 해야 미완성처럼 보이지 않을까요? 프롬프트에는 'Spot Illustration'이라고 적혀 있어요. 넓은 여백 속에 놓인 테두리 없는 작은 그림을 뜻해요. 윤곽선은 깔끔하게 정리하고, 색은 한두 곳에만 살짝 찍어요. 옆에 짧은 글 한 줄을 놓으면 여백도 의도적으로 남긴 듯 보여요.",
+    "trick_prompt": "미색 종이 바탕, 넓은 여백 속 작은 삽화, 배경 없이 검은 펜 선으로 주제를 그려 작은 공간만 차지하게 하기, 원본 이미지의 옅은 색 한 가지로 포인트 채색, 짧은 손글씨 문구.",
+    "when": "배경이 복잡한 사진에 잘 어울려요. 우산을 쓰고 차를 기다리는 사람, 창가의 뒷모습, 돌 제방 위의 작은 물건 같은 장면이요.",
+    "tagline": "사진 속 주제를 작고 흑백인 손그림 스티커 그래픽으로 그리고, 옅은 색을 한 곳에만 살짝 더해요.",
     "look": "주인공의 윤곽, 동작, 비율, 가장 알아보기 쉬운 특징만 남겨 아주 작고 독립된 스티커 같은 손그림 그래픽으로 만들고, 넓고 깨끗한 여백의 가운데나 살짝 비켜난 자리에 놓습니다. 검정이나 짙은 회색 손그림 선에 흰색이나 옅은 색 면을 더하며, 윤곽은 분명하지만 손그림 특유의 불규칙함이 조금 남습니다. 화면은 거의 흑백뿐이고, 색은 사진에서 가져온 옅은 한 가지, 주로 아이스 블루나 하늘색을 아주 작은 면적에만 씁니다. 여백 가장자리에 조용한 글자 몇 개를 둘 수 있습니다.",
-    "traits": ["작은 단독 그래픽", "손그림 스티커", "흑백 위주", "옅은 색 한 점", "넓은 여백"],
+    "traits": ["작은 그래픽 하나", "손그림 스티커 느낌", "흑백 위주", "한 곳에만 옅은 색", "넓은 여백"],
     "good": [
       "윤곽이 분명한 하나의 주인공: 강아지, 컵, 모자, 작은 자동차",
       "분명한 작은 동작이 있는 사람이나 동물: 기지개 켜는 고양이, 점프하는 사람, 공을 문 강아지",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "ملصق أحادي اللون بلمسة فاتحة",
-    "tagline": "يرسم عنصر الصورة ملصقاً صغيراً بالأبيض والأسود مرسوماً باليد، مع لمسة لون فاتح واحدة.",
+    "name": "لمسة أزرق جليدي فاتح · تكوين بالمساحة السلبية · كتاب مقالات",
+    "old_name": "ملصق أحادي اللون بلمسة فاتحة",
+    "open": "كأنها قطعة صغيرة قُصّت من ألبوم صور ولُصقت على ورقة بيضاء. تمتد كلمات إنجليزية فوق مساحة واسعة فارغة، وعلى الرسم الخطي لمسات خفيفة من اللون.",
+    "points": [
+      {
+        "title": "بعد حذف السقف، تحجب المظلّة المطر",
+        "text": "في مشهد البحر الماطر، كانت المظلّة الشفافة مرفوعة أصلاً تحت سقف معدني. حُذف من الرسم مأوى انتظار الحافلة واللافتة، وبقي المقعد الأزرق والشخص المسن ممسكاً بالمظلّة وبرك الماء. بعد اختفاء السقف، تنساب خيوط المطر المائلة عند حافة المظلّة، فتبدو هذه المظلّة كأنها تحجب المطر حقاً.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "بضع لمسات من الأزرق ترسم الخليج كله",
+        "text": "في مشهد البحر من المرتفع، تمتزج ألوان مائية بأزرق جليدي فاتح مع الورق عند الحواف بلا إطار. رُسم الشخص المسن القريب بحجم كبير، وصغرت قوارب الصيد البعيدة حتى بدت قوارب صغيرة مرسومة بخطوط بسيطة. ومع هذا الفرق في الحجم، ترسم لمسة زرقاء بحجم الكف خليجاً واسعاً.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "كيف تترك معظم الورقة فارغة من دون أن يبدو الرسم غير مكتمل؟ يستخدم الموجّه عبارة «Spot Illustration»، أي رسم توضيحي صغير بلا إطار يطفو في مساحة فارغة. تُرسم الحدود بنظافة، وتُضاف لمسة لون في موضع أو موضعين فقط، ثم يُكتب سطر صغير بجانبها؛ عندها تبدو المساحة الفارغة مقصودة.",
+    "trick_prompt": "رسم توضيحي صغير يطفو في مساحة فارغة على ورق عاجي، مع مساحة واسعة فارغة ومن دون خلفية؛ يرسم قلم حبر أسود الجسم بخطوط واضحة، ويشغل مساحة صغيرة فقط؛ لمسة بلون فاتح واحد من الصورة الأصلية، مع عبارة قصيرة بخط اليد.",
+    "when": "تناسب الصور ذات الخلفيات المزدحمة: شخص ينتظر الحافلة وهو يحمل مظلّة، أو هيئة من الخلف قرب نافذة، أو غرض صغير على سدّ حجري.",
+    "tagline": "يحوّل موضوع الصورة إلى ملصق صغير مرسوم يدوياً بالأبيض والأسود، مع لمسة واحدة بلون فاتح.",
     "look": "لا يبقى من العنصر سوى حدوده وحركته ونِسبه وأوضح ملامحه، فيتحول إلى رسم يدوي صغير جداً قائم بذاته يشبه الملصق، يوضع في وسط فراغ واسع ونظيف أو منحرفاً عنه قليلاً. خطوط يدوية سوداء أو رمادية داكنة مع أشكال مصمتة بيضاء أو فاتحة، بحدود واضحة وشيء من عدم الانتظام الذي تتركه اليد. الصورة كلها تقريباً بالأبيض والأسود، واللون الوحيد درجة فاتحة مأخوذة من الصورة، غالباً أزرق جليدي أو سماوي، لا تملأ إلا بقعة صغيرة جداً. يمكن وضع كلمات هادئة قليلة عند حافة الفراغ.",
-    "traits": ["رسم صغير واحد", "ملصق مرسوم باليد", "أبيض وأسود", "لمسة فاتحة واحدة", "فراغ واسع"],
+    "traits": ["رسم صغير واحد", "طابع ملصق مرسوم يدوياً", "يغلب عليه الأبيض والأسود", "لمسة واحدة بلون فاتح", "مساحة بيضاء واسعة"],
     "good": [
       "عنصر واحد واضح الحدود: كلب، فنجان، قبعة، سيارة صغيرة",
       "شخص أو حيوان في حركة صغيرة واضحة: قطة تتمطى، شخص يقفز، كلب يمسك كرة",
